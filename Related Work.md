@@ -1,5 +1,3 @@
-# Related Work
-
 This page contains notes on existing music library APIs and how we can take inspiration from them.
 
 ## Common APIs
