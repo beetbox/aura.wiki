@@ -8,6 +8,10 @@ We should probably provide at least a coarse-grained (all-or-nothing) authentica
 * The server should report whether authentication is required (optionally, it can be wide-open; for example, when it's on a local network).
 * It would be nice to avoid tying ourselves to passwords. One idea is something like OAuth, but that seems to heavyweight. Some manner of one-time codes would be nice. Not sure how to accomplish this smoothly without, e.g., sending email.
 
+## Writable API
+
+A standard extension should allow for `PUT`/`PATCH`/`DELETE` requests to modify the collection. This allows for fully-functional music managers as clients.
+
 ## Database Versioning
 
 Clients should be able to sync the entire database and then efficiently ask the server for updates. At a coarse grain, this could work by just asking whether the database has changed (like DAAP). Or it could go full-on and report changes since a previous snapshot.
