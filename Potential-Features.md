@@ -51,4 +51,4 @@ A standard extension should almost certainly exist for exposing and editing play
 
 [Groove Basin](https://github.com/andrewrk/groovebasin/) protocol has no concept of querying. Instead, you "subscribe" to certain things and then the server keeps you up to date using a delta format. For example you can subscribe to the music library index, and receive a full JSON dump of all the music library tags. When something changes you receive a tiny delta with the change. So clients can be easily written to be responsive and up to date. (Also consider how this helps the client always display the correct play/pause state.)
 
-This requires a persistent connection. Over HTTP this means WebSockets, Server-Sent Events, or long-polling.
+This requires a persistent connection. Over HTTP this means WebSockets, Server-Sent Events, or long-polling. The [JSON Patch](http://jsonpatch.com) standard also seems relevant as there are many interoperable libraries for both diff and patch operations. [Rocket](https://rocket.github.io) is a proposal for using JSON Patch with Server-Sent Events to overlay streaming on top of ordinary REST resources.
