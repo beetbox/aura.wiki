@@ -85,4 +85,6 @@ A somewhat different approach—more like a complete music player client like To
 
 Focuses on keeping clients up to date in real time. Instead of querying for information, you "subscribe" to information and are pushed information as it is updated.
 
+Also designed to reduce conflicts when multiple clients are sending update commands at the same time. Two clients can update the play queue simultaneously without race conditions causing one of the updates to do something unexpected.
+
 [Groove Basin Protocol]: https://github.com/andrewrk/groovebasin/
