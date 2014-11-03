@@ -80,3 +80,9 @@ Straightforward REST-esque design.
 A somewhat different approach—more like a complete music player client like Tomahawk than a server. Separated into client and server (UI) components, but not along the lines that we're targeting.
 
 [cloudtunes]: https://github.com/jakubroztocil/cloudtunes
+
+### [Groove Basin Protocol][]
+
+Focuses on keeping clients up to date in real time. Instead of querying for information, you "subscribe" to information and are pushed information as it is updated.
+
+[Groove Basin Protocol]: https://github.com/andrewrk/groovebasin/
