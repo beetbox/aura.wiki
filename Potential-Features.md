@@ -38,7 +38,7 @@ The base API supports exact matching on the assumption that clients will allow m
 
 ## Server-Side Player
 
-There should probably be a standard extension for supporting a player on the server side, controlled by the client (along the lines of MPD, XMMS2, MPRIS, DACP, Mopidy, and Ampache "serverplay").
+There should probably be a standard extension for supporting a player on the server side, controlled by the client (along the lines of MPD, XMMS2, MPRIS, DACP, Mopidy, Groove Basin, and Ampache "serverplay").
 
 ## Playlists
 
