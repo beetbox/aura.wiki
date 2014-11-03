@@ -46,3 +46,9 @@ A standard extension should almost certainly exist for exposing and editing play
 
 [cors]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS
 [play]: https://github.com/play/play
+
+## Real-time data
+
+[Groove Basin](https://github.com/andrewrk/groovebasin/) protocol has no concept of querying. Instead, you "subscribe" to certain things and then the server keeps you up to date using a delta format. For example you can subscribe to the music library index, and receive a full JSON dump of all the music library tags. When something changes you receive a tiny delta with the change. So clients can be easily written to be responsive and up to date.
+
+This requires a persistent connection. Over HTTP this means WebSockets, Server-Sent Events, or long-polling.
