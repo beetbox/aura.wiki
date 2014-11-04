@@ -88,3 +88,13 @@ Focuses on keeping clients up to date in real time. Instead of querying for info
 Also designed to reduce conflicts when multiple clients are sending update commands at the same time. Two clients can update the play queue simultaneously without race conditions causing one of the updates to do something unexpected.
 
 [Groove Basin Protocol]: https://github.com/andrewrk/groovebasin/
+
+### [Mopidy][]
+
+Mopidy started as MPD-alike with Spotify, but has since evolved to be a multi frontend/backend streaming solution. The main bit relevant for AURA is parts of our core model for tracking state and allowing frontends to modify things. Core is exposed to clients through a MPD-frontend that translates core to MPD-protocol and a HTTP-frontend which speaks JSON-RPC over WS or HTTP "REST". Pushing events to clients is supported using MPD idle or WS.
+
+Note that the current core API is rather data heavy and there is work underway to only operate on refrences so we can dedupe the data sent in mopidy#704 The goals for 1.x is also breaking API changes of core to take into account things learned so far.
+
+As of 2014-11-04 it looks like it would be trivial to add a AURA frontend to mopidy.
+
+[Mopidy]: https://docs.mopidy.com/en/latest/api/core/
