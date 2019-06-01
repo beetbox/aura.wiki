@@ -98,3 +98,9 @@ Note that the current core API is rather data heavy and there is work underway t
 As of 2014-11-04 it looks like it would be trivial to add a AURA frontend to mopidy.
 
 [Mopidy]: https://docs.mopidy.com/en/latest/api/core/
+
+### [Funkwhale][]
+
+A music streaming server with an ActivityPub-based federation twist.
+
+[funkwhale]: https://funkwhale.audio
